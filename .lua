@@ -3,7 +3,7 @@ local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local UIS = game:GetService("UserInputService")
 local lp = Players.LocalPlayer
-
+ 
 -- Ajustes
 local enabled = false
 local speed, radius, height = 2, 6, 0
